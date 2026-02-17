@@ -1,0 +1,21 @@
+.demo2{
+    color:teal;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.stud table{
+border:1px solid teal;
+width:240px;
+margin:20px;
+border-collapse: collapse;
+}
+
+.stud table th,td{
+text-align: left;
+border:1px solid teal;
+padding:10px 10px;
+
+}
+.stud table th{
+    width:50px;
+}
